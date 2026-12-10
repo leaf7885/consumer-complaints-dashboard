@@ -1,0 +1,94 @@
+{
+  "source": "CFPB Consumer Complaint Database",
+  "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+  "retrieved_at": "2026-12-10T01:29:25.207378+00:00",
+  "scope": "All API-published Washington State complaints received in calendar year 2025",
+  "state": "WA",
+  "year": 2025,
+  "record_count": 42096,
+  "complete_partitions": true,
+  "partitions": [
+    {
+      "start": "2025-01-01",
+      "end": "2025-01-31",
+      "count": 3086,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-01-01&date_received_max=2025-01-31&no_aggs=true"
+    },
+    {
+      "start": "2025-02-01",
+      "end": "2025-02-28",
+      "count": 2272,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-02-01&date_received_max=2025-02-28&no_aggs=true"
+    },
+    {
+      "start": "2025-03-01",
+      "end": "2025-03-31",
+      "count": 2698,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-03-01&date_received_max=2025-03-31&no_aggs=true"
+    },
+    {
+      "start": "2025-04-01",
+      "end": "2025-04-30",
+      "count": 2566,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-04-01&date_received_max=2025-04-30&no_aggs=true"
+    },
+    {
+      "start": "2025-05-01",
+      "end": "2025-05-31",
+      "count": 2653,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-05-01&date_received_max=2025-05-31&no_aggs=true"
+    },
+    {
+      "start": "2025-06-01",
+      "end": "2025-06-30",
+      "count": 2908,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-06-01&date_received_max=2025-06-30&no_aggs=true"
+    },
+    {
+      "start": "2025-07-01",
+      "end": "2025-07-31",
+      "count": 3387,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-07-01&date_received_max=2025-07-31&no_aggs=true"
+    },
+    {
+      "start": "2025-08-01",
+      "end": "2025-08-31",
+      "count": 3744,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-08-01&date_received_max=2025-08-31&no_aggs=true"
+    },
+    {
+      "start": "2025-09-01",
+      "end": "2025-09-30",
+      "count": 3945,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-09-01&date_received_max=2025-09-30&no_aggs=true"
+    },
+    {
+      "start": "2025-10-01",
+      "end": "2025-10-31",
+      "count": 4768,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-10-01&date_received_max=2025-10-31&no_aggs=true"
+    },
+    {
+      "start": "2025-11-01",
+      "end": "2025-11-30",
+      "count": 4588,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-11-01&date_received_max=2025-11-30&no_aggs=true"
+    },
+    {
+      "start": "2025-12-01",
+      "end": "2025-12-31",
+      "count": 5481,
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=10000&state=WA&date_received_min=2025-12-01&date_received_max=2025-12-31&no_aggs=true"
+    }
+  ],
+  "excluded_fields": [
+    "ZIP code",
+    "consumer narrative"
+  ],
+  "limitations": [
+    "Complaints are allegations, not verified fraud.",
+    "Not a representative sample; counts lack exposure denominators.",
+    "Product and issue taxonomy changes affect comparisons.",
+    "Historical records can change after publication."
+  ]
+}
